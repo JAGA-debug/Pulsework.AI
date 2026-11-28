@@ -1,16 +1,15 @@
-import Card from "./Card";
+import Card from "./card";
+
 function Mobiles(){
     return(
         <>
-         <h1>Mobiles</h1>
-        <div className="mobile">
-        <Card name="iphone" image="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-witb-star-white-202609_FMT_WHH?wid=688&hei=744&fmt=jpeg&qlt=90&.v=UXRzMmJCVFBRbmt6ckpmVFpkSGV6eEtyVERMOFdiWWk0VWhrQzkzZjY1eS9yd2xEK3NmZ0hESDl0Ny9qQ0JkVHM2dldETnFhMG5PaUx3dEUvSEQyWjFKM1Q5eVhMMytSb1pTa0R5OWk3VjFWZVVDWDEwR2dwMitGTkRzT00raGY" price="₹300000"/>
-        <Card name="samsung" image="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTtb-QnzqRoP1h0SgwWr1H6nQnmzn5LXe9gWOQMd_4hPJUBUlnQrnLIQlDlhmPRUrJ0qVmiqVfP3ACsi1_mo_tTqbJJ39dbaW9WN3F-caV308lQg4T-dC_YZNEvg7j_Ze4t6MnTnuly3UU&usqp=CAc" price="₹100000"/>
-        <Card name="vivo" image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE_lFZQHJ4GC6bIwcoZ-Na7BX-K8pzWEtu7E6oDwIrdw&s" price="₹50000"/>
-        <Card name="Nothing" image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKpKJS6o8N_sb_qcvj-oItu3fiZGCNIOAZ_JqtGYW91A&s" price="₹25000"/>
-        </div> 
+        <h1>Mobiles</h1>
+            <div className="container">
+                <Card name = "iphone" image = "https://imgs.search.brave.com/fulGxG5YlQjcQLH-NILhoTTOt4hm8Kf-ecrqLuLjlHQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YXBwbGUuY29tL3Yv/aXBob25lLTE4LXBy/by9lL2ltYWdlcy9v/dmVydmlldy9wcm9k/dWN0LXZpZXdlci9j/b2xvcl9idXJndW5k/eV9fZjk1aXQ3YTZk/bnlxX2xhcmdlLmpw/Zw" price = "price: 1000000" description = "iphone 1 pro max 512gb RAM"/>
+                <Card name = "motorola" image ="https://imgs.search.brave.com/E8gJY948LrqR7BOc7eIRkAAqNiKV_g0U1B-LBEtU60U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tb3Rv/cm9sYWluLnZ0ZXhh/c3NldHMuY29tL2Fy/cXVpdm9zL2lkcy8x/NjIxNDUtODAwLWF1/dG8_d2lkdGg9ODAw/JmhlaWdodD1hdXRv/JmFzcGVjdD10cnVl" price = "price: 20000" description = "motorola g85 12gb RAM 256gb ROM"/>
+                <Card name = "Samsung" image = "https://imgs.search.brave.com/KGeVhTlXHFZl5-E8zMtqOYHCcFsjhPqAqUTnNsQfxNM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Ftc3VuZy5j/b20vaXMvaW1hZ2Uv/c2Ftc3VuZy9wNnBp/bS9pbi9zMjYwMi9n/YWxsZXJ5L2luLWdh/bGF4eS1zMjYtczk0/Mi1zbS1zOTQyYnp2/cWlucy10aHVtYi01/NTA4ODM4NzM_JDMx/MF9OX1BORyQ" price = "price: 40000" description = "Samsung s25se 12gb RAM 512gb ROM"/>
+            </div>
         </>
     )
-    
 }
 export default Mobiles;

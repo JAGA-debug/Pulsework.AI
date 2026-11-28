@@ -1,13 +1,13 @@
 function Card(props){
-    console.log(props);
-    
     return(
         <>
         <div className="box">
-          <h1>{props.name}</h1>
-          <img src={props.image} alt="" />
-          <h2>{props.price}</h2>
-
+            
+            <img src={props.image} alt="" class = "cards" />
+            <h3>{props.description}</h3>
+            <h2>{props.price}</h2>
+            
+            
         </div>
         </>
     )
